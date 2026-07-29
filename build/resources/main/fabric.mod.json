@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "huxs-addonds",
+  "version": "0.1.0",
+  "name": "Huxs Addonds",
+  "description": "Separate Meteor addon for Hux utility, skin blink, and mass mining modules.",
+  "authors": [
+    "hux"
+  ],
+  "contact": {
+    "sources": "local"
+  },
+  "icon": "assets/template/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "meteor": [
+      "com.hux.addonds.HuxsAddonds"
+    ]
+  },
+  "mixins": [
+    "huxs-addonds.mixins.json"
+  ],
+  "custom": {
+    "meteor-client:color": "225,25,25",
+    "modmenu": {
+      "parent": {
+        "id": "meteor-client"
+      }
+    }
+  },
+  "depends": {
+    "java": ">=21",
+    "minecraft": [">=1.21 <1.27"],
+    "meteor-client": "*"
+  }
+}
